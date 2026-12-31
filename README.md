@@ -6,6 +6,13 @@
 ![Flask](https://img.shields.io/badge/Flask-3.0-black)
 ![Machine Learning](https://img.shields.io/badge/ML-ScikitLearn-orange)
 ![Status](https://img.shields.io/badge/Status-Prototype-yellow)
+# ☀️ Solar Energy Generation & Weather Analytics
+
+#### CS50x Final Project by Om Patel
+
+#### Video Demo: https://youtu.be/FEIasmlvAa0
+
+A modern, responsive solar energy analytics platform combining historical data visualization, weather analytics, machine learning predictions, and database integration.
 
 ## ⭐ Features
 
